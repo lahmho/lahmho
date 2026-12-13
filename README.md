@@ -1,4 +1,4 @@
-- 👋 Hi, I’m @lahm_ho
+- 👋 Hi, I’m Lahm
 
 <!---
 lamho/lamho is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
